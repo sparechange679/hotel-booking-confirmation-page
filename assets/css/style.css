@@ -211,7 +211,8 @@ h1, h2, h3, h4 {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 1.25rem 1.25rem 0.5rem;
+    padding: 0 1.25rem 0 0.5rem;
+    border-bottom: 1px solid var(--neutral-200);
 }
 
 .logo {
@@ -220,11 +221,9 @@ h1, h2, h3, h4 {
     gap: 0.5rem;
 }
 
-.logo svg {
-    width: 1.75rem;
-    height: 1.75rem;
-    flex-shrink: 0;
-    color: var(--sun-500);
+.logo img {
+    width: 6rem;
+    height: 6rem;
 }
 
 .logo-text {
@@ -300,17 +299,15 @@ h1, h2, h3, h4 {
 
 .sidebar-top {
     display: flex;
+    margin-top: -2rem;
     align-items: center;
+    border-bottom: 1px solid var(--neutral-400);
     justify-content: space-between;
 }
 
-.sidebar .logo svg {
-    width: 2rem;
-    height: 2rem;
-}
-
-.sidebar .logo-text {
-    font-size: 1.2rem;
+.sidebar .logo img {
+    width: 6.5rem;
+    height: 6.5rem;
 }
 
 .menu-close-label {
@@ -334,11 +331,10 @@ h1, h2, h3, h4 {
     transition: background 0.15s ease, color 0.15s ease;
 }
 
-.nav-link svg {
+.nav-link img {
     width: 1.15rem;
     height: 1.15rem;
     flex-shrink: 0;
-    color: var(--neutral-600);
 }
 
 .nav-link span.label {
@@ -385,7 +381,7 @@ h1, h2, h3, h4 {
     overflow: hidden;
     border-radius: var(--radius-md);
     padding: 1.1rem 1.25rem 1.3rem;
-    background: linear-gradient(155deg, var(--sun-300), var(--sun-500) 115%);
+    background: linear-gradient(155deg, var(--sun-300), var(--sun-500) 300%);
     color: var(--terracotta-700);
 }
 
@@ -396,7 +392,6 @@ h1, h2, h3, h4 {
     width: 5.5rem;
     height: 5.5rem;
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 35%, hsl(45, 100%, 82%), var(--sun-500) 70%);
     opacity: 0.9;
 }
 
@@ -678,7 +673,6 @@ h1, h2, h3, h4 {
 .barcode {
     width: 5.5rem;
     height: 2rem;
-    color: var(--neutral-800);
     flex-shrink: 0;
 }
 
@@ -686,16 +680,17 @@ h1, h2, h3, h4 {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    border-top: 1px dashed var(--neutral-400);
+    padding-top: 1.5rem;
 }
 
 .card--welcome .eyebrow {
     color: hsla(41, 90%, 88%, 0.75);
 }
 
-.welcome-head svg {
-    width: 1.4rem;
-    height: 1.4rem;
-    color: var(--sun-200);
+.welcome-head img {
+    width: 2.5rem;
+    height: 2.5rem;
 }
 
 .welcome-lead {
