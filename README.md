@@ -15,7 +15,6 @@ This is a solution to the [Hotel booking confirmation page challenge on Frontend
   - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
 
 ## Overview
 
@@ -70,31 +69,33 @@ const proudOfThisFunc = () => {
 }
 ```
 
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+In upcoming challenges, I plan to:
+- Deepen my knowledge of advanced CSS subgrid and container queries for even more modular component designs.
+- Explore micro-animations and interactive feedback using CSS transitions on buttons and card elements.
+- Continue auditing and improving web accessibility, according to WCAG 2.1 AA standards.
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+- [MDN Web Docs: Responsive images with `<picture>`](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) - Clarified best practices for responsive art direction.
+- [A Modern CSS Reset by Andy Bell](https://piccalil.li/blog/a-modern-css-reset/) – Provided a clean foundation for consistent cross-browser baseline styles.
+- [WebAIM: CSS in Action – Invisible Content](https://webaim.org/techniques/css/invisiblecontent/) - A great guide on accessible screen reader utilities (`.sr-only`).
+- [Google Web Fonts Helper](https://gwfh.mranftl.com/fonts/fraunces?subsets=latin) - Helped me find and download the necessary `@font-face` definitions for Montserrat and Fraunces.
+- [Favicon Generator](https://favicon.io/favicon-converter/) – Helped me generate a custom favicon for the project.
 
 ### AI Collaboration
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
-
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
+- **Tools used**: JetBrains AI / Junie assistant.
+- **How it was used**: Assisted in verifying design specifications, generating semantic markup skeletons, structuring CSS custom properties, ensuring accessibility compliance (such as screen reader announcements and focus states), and documenting the implementation process.
+- **What worked well**: Rapid iteration, clean code generation adhering to best practices, and automated validation against IDE inspections.
+- **What to watch out for**: Ensuring that generated dimensions, font pairings, and responsive breakpoints closely match the exact design tokens and assets provided.
 
 ## Author
 
+- Name - Blessings Kishindo Sabuni
 - Website - [Portfolio](https://mac-os-portfolio-pink-seven.vercel.app/)
 - Frontend Mentor - [@sparechange679](https://www.frontendmentor.io/profile/sparechange679)
 - Githuub - [@sparechange679](https://github.com/sparechange679)
 
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
