@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <<link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="assets/images/favicon/site.webmanifest">
+
+  <title>Maison Soleil | Booking confirmation</title>
+  <meta name="description" content="Booking confirmation for Maison Soleil, Cassis.">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <input type="checkbox" id="menu-toggle" class="menu-toggle-input">
+
+  <div class="page">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <a class="logo" href="#">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2.5M12 19.5V22M4.22 4.22l1.77 1.77M18.01 18.01l1.77 1.77M2 12h2.5M19.5 12H22M4.22 19.78l1.77-1.77M18.01 5.99l1.77-1.77"/>
+          </svg>
+          <span class="logo-text"><em>Maison</em>Soleil</span>
+        </a>
+        <label for="menu-toggle" class="icon-btn menu-close-label" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18"/>
+          </svg>
+        </label>
+      </div>
+
+      <nav class="nav" aria-label="Guest navigation">
+        <ul>
+          <li>
+            <a href="#" class="nav-link is-active" aria-current="page">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/>
+                <path d="M3 18v2M21 18v2"/>
+                <path d="M3 12V7a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v3"/>
+                <path d="M11 12V9a1 1 0 0 1 1-1h6a2 2 0 0 1 2 2v2"/>
+              </svg>
+              <span class="label">Your stay</span>
+              <span class="nav-badge">1</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="nav-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 11.5 12 4l8 7.5"/>
+                <path d="M6 10v9a1 1 0 0 0 1 1h3v-5h4v5h3a1 1 0 0 0 1-1v-9"/>
+              </svg>
+              <span class="label">The house</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="nav-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/>
+                <circle cx="12" cy="9.5" r="2.25"/>
+              </svg>
+              <span class="label">Around town</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="nav-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 16c0-6 4-10.5 8.5-10.5S20 8 20 12.5 15.8 20 12 20c-2 0-2.7-1-4-1s-2 .8-3 .8C3.6 19.8 4 17 4 16Z"/>
+                <path d="M8 8.5c.8 1 .8 3 0 4.3M12 6.5c.9 1.4.9 4.3 0 5.8M16 8.5c.8 1.2.8 3.4 0 4.6"/>
+              </svg>
+              <span class="label">Breakfast</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="nav-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3.5" y="5.5" width="17" height="13" rx="2"/>
+                <path d="m4.5 7 7.5 6 7.5-6"/>
+              </svg>
+              <span class="label">Messages</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="weather-card">
+          <div class="weather-decoration" aria-hidden="true"></div>
+          <p class="eyebrow">Today in Cassis</p>
+          <p class="weather-temp">27&deg;</p>
+          <p class="weather-desc">Sunny &middot; light breeze</p>
+        </div>
+
+        <p class="sidebar-footer">
+          <span>Est. 1987</span>
+          <span>Maison Soleil &middot; 12 Rue des Oliviers &middot; Cassis</span>
+          <span>&copy; 2026 Maison Soleil</span>
+        </p>
+      </div>
+    </aside>
+
+    <label for="menu-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+
+    <!-- Main content -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <a class="logo" href="#">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2.5M12 19.5V22M4.22 4.22l1.77 1.77M18.01 18.01l1.77 1.77M2 12h2.5M19.5 12H22M4.22 19.78l1.77-1.77M18.01 5.99l1.77-1.77"/>
+          </svg>
+          <span class="logo-text"><em>Maison</em>Soleil</span>
+        </a>
+        <label for="menu-toggle" class="icon-btn menu-open-label" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </label>
+      </header>
+
+      <main class="main">
+        <div class="page-header">
+          <p class="eyebrow">Booking &middot; Confirmed</p>
+          <div class="page-header-row">
+            <h1>Bienvenue, <em>Lucia.</em></h1>
+            <div class="actions">
+              <button type="button" class="btn btn--outline">Print receipt</button>
+              <button type="button" class="btn btn--solid">Add to calendar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cards-stack">
+          <article class="card card--welcome">
+            <div class="welcome-head">
+              <p class="eyebrow">Welcome card</p>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4.5"/>
+                <path d="M12 2v2.5M12 19.5V22M4.22 4.22l1.77 1.77M18.01 18.01l1.77 1.77M2 12h2.5M19.5 12H22M4.22 19.78l1.77-1.77M18.01 5.99l1.77-1.77"/>
+              </svg>
+            </div>
+            <p class="welcome-lead">A note from your host,</p>
+            <h2 class="welcome-name">Margaux.</h2>
+            <p class="welcome-body">We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat &ndash; Poivre &ndash; pretending not to notice you.</p>
+            <div class="welcome-room">
+              <p class="eyebrow">Room</p>
+              <p class="room-name">La Garrigue</p>
+            </div>
+          </article>
+
+          <article class="card card--receipt">
+            <div class="receipt-head">
+              <p class="eyebrow">Receipt</p>
+              <p class="receipt-number">
+                <span>&#8470; MS-2026</span><br>
+                <span>0421-AH</span>
+              </p>
+            </div>
+            <h2 class="card-title">Your stay</h2>
+
+            <hr class="dash">
+
+            <div class="stay-dates">
+              <div>
+                <p class="eyebrow">Check in</p>
+                <p class="date-big">25 Apr</p>
+                <p class="date-sub">Saturday &middot; 15:00</p>
+              </div>
+              <div>
+                <p class="eyebrow">Check out</p>
+                <p class="date-big">29 Apr</p>
+                <p class="date-sub">Wednesday &middot; 11:00</p>
+              </div>
+            </div>
+
+            <hr class="dash">
+
+            <ul class="line-items">
+              <li><span>Room &middot; La Garrigue &middot; 4 nights</span><span>&euro; 620.00</span></li>
+              <li><span>Breakfast &middot; 2 guests</span><span>&euro; 96.00</span></li>
+              <li><span>Tourist tax</span><span>&euro; 14.40</span></li>
+            </ul>
+
+            <hr class="solid">
+
+            <div class="total-row">
+              <p class="eyebrow">Total paid</p>
+              <p class="total-amount">&euro; 730.40</p>
+            </div>
+
+            <div class="receipt-foot">
+              <p class="paid-via">Paid &middot; Wise &middot; GBP</p>
+              <svg class="barcode" viewBox="0 0 100 36" fill="currentColor" aria-label="Booking barcode">
+                <rect x="0.0" y="0" width="2" height="36"/>
+                <rect x="4.0" y="0" width="1" height="36"/>
+                <rect x="6.5" y="0" width="1" height="36"/>
+                <rect x="9.0" y="0" width="2" height="36"/>
+                <rect x="12.5" y="0" width="3" height="36"/>
+                <rect x="17.5" y="0" width="1" height="36"/>
+                <rect x="20.0" y="0" width="1" height="36"/>
+                <rect x="24.0" y="0" width="1" height="36"/>
+                <rect x="27.0" y="0" width="1" height="36"/>
+                <rect x="31.0" y="0" width="1" height="36"/>
+                <rect x="33.5" y="0" width="1" height="36"/>
+                <rect x="36.0" y="0" width="3" height="36"/>
+                <rect x="42.0" y="0" width="1" height="36"/>
+                <rect x="45.0" y="0" width="1" height="36"/>
+                <rect x="48.0" y="0" width="2" height="36"/>
+                <rect x="53.0" y="0" width="1" height="36"/>
+                <rect x="55.5" y="0" width="3" height="36"/>
+                <rect x="61.0" y="0" width="3" height="36"/>
+                <rect x="66.0" y="0" width="1" height="36"/>
+                <rect x="69.0" y="0" width="2" height="36"/>
+                <rect x="72.5" y="0" width="3" height="36"/>
+                <rect x="77.0" y="0" width="3" height="36"/>
+                <rect x="81.5" y="0" width="3" height="36"/>
+                <rect x="86.5" y="0" width="1" height="36"/>
+                <rect x="90.5" y="0" width="2" height="36"/>
+                <rect x="95.0" y="0" width="1" height="36"/>
+              </svg>
+            </div>
+          </article>
+
+          <p class="hover-hint">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c.6 4.7 2.3 7 7 8-4.7 1-6.4 3.3-7 8-.6-4.7-2.3-7-7-8 4.7-1 6.4-3.3 7-8Z"/></svg>
+            Hover to fan
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c.6 4.7 2.3 7 7 8-4.7 1-6.4 3.3-7 8-.6-4.7-2.3-7-7-8 4.7-1 6.4-3.3 7-8Z"/></svg>
+          </p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card info-card--arrival">
+            <div class="info-card-head">
+              <span class="left">
+                <span class="info-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="8" cy="15" r="3.5"/>
+                    <path d="M10.5 12.5 18 5m0 0h-3.2M18 5v3.2M15.3 7.7l2 2"/>
+                  </svg>
+                </span>
+                <span class="eyebrow">Arrival</span>
+              </span>
+              <span class="info-number">01</span>
+            </div>
+            <h3>Check-in from 15:00</h3>
+            <p class="info-sub">Sat, 25 April</p>
+            <p class="info-body">Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree.</p>
+          </article>
+
+          <article class="info-card info-card--wifi">
+            <div class="info-card-head">
+              <span class="left">
+                <span class="info-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4.5 9.5a11 11 0 0 1 15 0"/>
+                    <path d="M7.3 12.8a7 7 0 0 1 9.4 0"/>
+                    <path d="M10.2 16a3 3 0 0 1 3.6 0"/>
+                    <circle cx="12" cy="18.5" r="0.9" fill="currentColor" stroke="none"/>
+                  </svg>
+                </span>
+                <span class="eyebrow">Wifi</span>
+              </span>
+              <span class="info-number">02</span>
+            </div>
+            <h3>Le Soleil &middot; Guest</h3>
+            <p class="info-sub">Password below</p>
+
+            <div class="wifi-box">
+              <div class="wifi-row">
+                <span class="field-label">Network</span>
+                <span class="field-value">Le Soleil &middot; Guest</span>
+              </div>
+              <div class="wifi-row">
+                <span class="field-label">Password</span>
+                <span class="field-value">
+                  soleil-2026
+                  <button type="button" class="copy-btn" data-copy="soleil-2026">Copy</button>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="info-card info-card--breakfast">
+            <div class="info-card-head">
+              <span class="left">
+                <span class="info-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 9h11v5a5.5 5.5 0 0 1-5.5 5.5H10.5A5.5 5.5 0 0 1 5 14V9Z"/>
+                    <path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"/>
+                    <path d="M8.5 3.5c-.6.9-.6 1.6 0 2.5M12 3.5c-.6.9-.6 1.6 0 2.5"/>
+                  </svg>
+                </span>
+                <span class="eyebrow">Breakfast</span>
+              </span>
+              <span class="info-number">03</span>
+            </div>
+            <h3>Served 8 &ndash; 10:30</h3>
+            <p class="info-sub">On the terrace</p>
+            <p class="info-body">Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before.</p>
+          </article>
+        </div>
+      </main>
+
+      <footer class="attribution">
+        Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+        Coded by <a href="#">Your Name Here</a>.
+      </footer>
+    </div>
+  </div>
+
+</body>
+</html>
