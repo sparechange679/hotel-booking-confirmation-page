@@ -16,7 +16,7 @@
 </head>
 <body>
 
-<input type="checkbox" id="menu-toggle" class="menu-toggle-input">
+<input type="checkbox" id="menu-toggle" class="menu-toggle-input" aria-controls="sidebar">
 
 <div class="page">
 
@@ -26,9 +26,6 @@
             <a class="logo" href="#">
                 <img src="assets/images/logo.svg" alt="logo icon image">
             </a>
-            <label for="menu-toggle" class="icon-btn menu-close-label" aria-label="Close menu">
-                <img src="assets/images/icon-close.svg" alt="close button icon image">
-            </label>
         </div>
 
         <nav class="nav" aria-label="Guest navigation">
@@ -70,8 +67,12 @@
         <div class="sidebar-bottom">
             <div class="weather-card">
                 <img src="assets/images/icon-weather.svg" class="weather-decoration" alt="">
-                <p class="eyebrow">Today in Cassis</p>
-                <p class="weather-temp">27&deg;</p>
+                <dl class="weather-reading">
+                    <div>
+                        <dt class="eyebrow">Today in Cassis</dt>
+                        <dd class="weather-temp">27&deg;</dd>
+                    </div>
+                </dl>
                 <p class="weather-desc">Sunny &middot; light breeze</p>
             </div>
 
@@ -83,7 +84,7 @@
         </div>
     </aside>
 
-    <label for="menu-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+    <div class="sidebar-backdrop" aria-hidden="true"></div>
 
     <!-- Main content -->
     <div class="main-wrap">
@@ -91,8 +92,11 @@
             <a class="logo" href="#">
                 <img src="assets/images/logo.svg" alt="logo icon image">
             </a>
-            <label for="menu-toggle" class="icon-btn menu-open-label" aria-label="Open menu">
-                <img src="assets/images/icon-menu.svg" alt="mobile menu icon image">
+            <label for="menu-toggle" class="icon-btn menu-toggle-label">
+                <span class="menu-toggle-open-text visually-hidden">Open menu</span>
+                <span class="menu-toggle-close-text visually-hidden">Close menu</span>
+                <img class="menu-toggle-open-icon" src="assets/images/icon-menu.svg" alt="">
+                <img class="menu-toggle-close-icon" src="assets/images/icon-close.svg" alt="">
             </label>
         </header>
 
@@ -137,16 +141,16 @@
                     <hr class="dash">
 
                     <div class="stay-dates">
-                        <div>
-                            <p class="eyebrow">Check in</p>
-                            <p class="date-big">25 Apr</p>
-                            <p class="date-sub">Saturday &middot; 15:00</p>
-                        </div>
-                        <div>
-                            <p class="eyebrow">Check out</p>
-                            <p class="date-big">29 Apr</p>
-                            <p class="date-sub">Wednesday &middot; 11:00</p>
-                        </div>
+                        <dl>
+                            <dt class="eyebrow">Check in</dt>
+                            <dd class="date-big"><time datetime="2026-04-25">25 Apr</time></dd>
+                            <dd class="date-sub">Saturday &middot; <time datetime="2026-04-25T15:00">15:00</time></dd>
+                        </dl>
+                        <dl>
+                            <dt class="eyebrow">Check out</dt>
+                            <dd class="date-big"><time datetime="2026-04-29">29 Apr</time></dd>
+                            <dd class="date-sub">Wednesday &middot; <time datetime="2026-04-29T11:00">11:00</time></dd>
+                        </dl>
                     </div>
 
                     <hr class="dash">
@@ -159,10 +163,10 @@
 
                     <hr class="solid">
 
-                    <div class="total-row">
-                        <p class="eyebrow">Total paid</p>
-                        <p class="total-amount">&euro; 730.40</p>
-                    </div>
+                    <dl class="total-row">
+                        <dt class="eyebrow">Total paid</dt>
+                        <dd class="total-amount">&euro; 730.40</dd>
+                    </dl>
 
                     <div class="receipt-foot">
                         <p class="paid-via">Paid &middot; Wise &middot; GBP</p>

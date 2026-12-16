@@ -1,6 +1,6 @@
 # Frontend Mentor - Hotel booking confirmation page solution
 
-This is a solution to the [Hotel booking confirmation page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/hotel-booking-confirmation-page). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+A responsive booking confirmation page for Maison Soleil, a fictional boutique hotel in Cassis. This project was created as a solution to the [Hotel booking confirmation page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/hotel-booking-confirmation-page).
 
 ## Table of contents
 
@@ -8,94 +8,103 @@ This is a solution to the [Hotel booking confirmation page challenge on Frontend
   - [The challenge](#the-challenge)
   - [Screenshot](#screenshot)
   - [Links](#links)
+- [Running locally](#running-locally)
 - [My process](#my-process)
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
+  - [AI collaboration](#ai-collaboration)
 - [Author](#author)
+- [Acknowledgments](#acknowledgments)
 
 ## Overview
 
 ### The challenge
 
-Users should be able to:
+The page presents a guest's booking details in a hotel-branded confirmation, welcome note, receipt, and information cards. It is designed to adapt from a mobile layout to a desktop layout.
 
-- View the optimal layout for the interface depending on their device's screen size
-- See hover and focus states for all interactive elements on the page
-- Open and close the navigation menu on smaller screens (optional JavaScript)
-- Copy the Wi-Fi password to their clipboard using the copy button (optional JavaScript)
+Implemented interactions and details include:
+
+- Responsive layouts, hover effects, and visible keyboard focus styles.
+- A CSS-only mobile navigation drawer controlled by a single labeled checkbox with open/close icons.
+- The closed mobile navigation is hidden from keyboard navigation, and the checkbox exposes its checked state to assistive technology.
+- Semantic descriptions for stay dates, payment total, and weather data.
+
+The Wi-Fi copy control, print receipt, add-to-calendar, and guest navigation destinations are visual placeholders and are not wired to actions yet.
+
+Use the menu toggle to close the drawer; Escape and the backdrop do not close it. Its checked state persists when resizing between mobile and desktop.
 
 ### Screenshot
 
-![Preview](screenshot/preview.jpg)
+![Maison Soleil booking confirmation page](./screenshot/preview.jpg)
 
 ### Links
 
-- Solution URL: [Source Code](https://github.com/sparechange679/hotel-booking-confirmation-page.git)
-- Live Site URL: [hotel booking confirmation page](https://sparechange679.github.io/hotel-booking-confirmation-page/)
+- Solution repository: [GitHub](https://github.com/sparechange679/hotel-booking-confirmation-page)
+- Live preview: [View the deployed page](https://sparechange679.github.io/hotel-booking-confirmation-page/)
+
+The hosted preview may not yet include the latest mobile-menu accessibility updates in the repository.
+
+## Running locally
+
+This is a static site and does not require a package manager or build step.
+
+1. Clone the repository:
+
+   ```sh
+   git clone https://github.com/sparechange679/hotel-booking-confirmation-page.git
+   cd hotel-booking-confirmation-page
+   ```
+
+2. Start a local web server from the project directory, for example:
+
+   ```sh
+   python3 -m http.server 8000
+   ```
+
+3. Open [http://localhost:8000](http://localhost:8000) in a browser.
 
 ## My process
 
 ### Built with
 
-- Semantic HTML5 markup
+- Semantic HTML5
 - CSS custom properties
-- Flexbox
-- CSS Grid
-- Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
+- Flexbox and CSS Grid
+- Responsive, mobile-first styling
+- HTML and CSS only; no JavaScript
+- Locally bundled Fraunces, DM Sans, and DM Mono fonts
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+Description lists work well for values that belong to a label, such as check-in dates and a paid total. Using `dt` and `dd` communicates those relationships without treating the values as page headings.
 
-To see how you can add code snippets, see below:
-
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
-```
-
+For the mobile menu, a single labeled checkbox provides a no-JavaScript toggle. CSS uses its checked state to reveal the drawer and backdrop, while `visibility: hidden` keeps closed navigation links out of keyboard navigation.
 
 ### Continued development
 
-In upcoming challenges, I plan to:
-- Deepen my knowledge of advanced CSS subgrid and container queries for even more modular component designs.
-- Explore micro-animations and interactive feedback using CSS transitions on buttons and card elements.
-- Continue auditing and improving web accessibility, according to WCAG 2.1 AA standards.
+- Connect the Wi-Fi copy button to the Clipboard API and provide feedback after copying.
+- Make the print receipt and add-to-calendar buttons perform their advertised actions.
+- Replace placeholder navigation links with working destinations.
+- Deploy the latest menu accessibility improvements to the live preview.
 
 ### Useful resources
 
-- [MDN Web Docs: Responsive images with `<picture>`](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) - Clarified best practices for responsive art direction.
-- [A Modern CSS Reset by Andy Bell](https://piccalil.li/blog/a-modern-css-reset/) – Provided a clean foundation for consistent cross-browser baseline styles.
-- [WebAIM: CSS in Action – Invisible Content](https://webaim.org/techniques/css/invisiblecontent/) - A great guide on accessible screen reader utilities (`.sr-only`).
-- [Google Web Fonts Helper](https://gwfh.mranftl.com/fonts/fraunces?subsets=latin) - Helped me find and download the necessary `@font-face` definitions for Montserrat and Fraunces.
-- [Favicon Generator](https://favicon.io/favicon-converter/) – Helped me generate a custom favicon for the project.
+- [Frontend Mentor challenge](https://www.frontendmentor.io/challenges/hotel-booking-confirmation-page) - The brief for the layout and responsive behavior.
+- [MDN: The description list element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl) - Reference for grouping terms and their descriptions.
+- [MDN: Checkbox input](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox) - Reference for the native checked state used by the CSS-only menu.
 
-### AI Collaboration
+### AI collaboration
 
-- **Tools used**: JetBrains AI / Junie assistant.
-- **How it was used**: Assisted in verifying design specifications, generating semantic markup skeletons, structuring CSS custom properties, ensuring accessibility compliance (such as screen reader announcements and focus states), and documenting the implementation process.
-- **What worked well**: Rapid iteration, clean code generation adhering to best practices, and automated validation against IDE inspections.
-- **What to watch out for**: Ensuring that generated dimensions, font pairings, and responsive breakpoints closely match the exact design tokens and assets provided.
+AI assistance was used to review accessibility semantics and the CSS-only mobile navigation behavior. The resulting changes were checked with syntax and whitespace validation and by exercising the menu at mobile and desktop viewport sizes.
 
 ## Author
 
-- Name - Blessings Kishindo Sabuni
-- Website - [Portfolio](https://mac-os-portfolio-pink-seven.vercel.app/)
-- Frontend Mentor - [@sparechange679](https://www.frontendmentor.io/profile/sparechange679)
-- Githuub - [@sparechange679](https://github.com/sparechange679)
+- GitHub: [@sparechange679](https://github.com/sparechange679)
+- Frontend Mentor: [@sparechange679](https://www.frontendmentor.io/profile/sparechange679)
+- Coded by: Blessings Kishindo Sabuni
 
+## Acknowledgments
+
+Thanks to [Frontend Mentor](https://www.frontendmentor.io/) for the challenge brief and project inspiration.
